@@ -1,125 +1,56 @@
-<table>
-<tr>
-<td>
-
-<img src="assets/snake-top.svg" width="100%" alt=""/>
-
 <div align="center">
 
-# Kathan Somani
-
-**Security Engineer · Data Protection · Zero Trust · Security Automation**
-
-<img src="assets/typing.svg" width="760" alt="Zscaler DLP and Zero Trust, Microsoft Sentinel, Defender XDR, Security Automation, Threat Intelligence, Security Tool Builder"/>
+<img src="assets/sunset-typing.svg" width="760" alt="Zscaler DLP and Zero Trust, Microsoft Sentinel, Defender XDR, Security Automation, Threat Intelligence, Security Tool Builder"/>
 
 </div>
 
-I work on data loss prevention, Zero Trust and detection engineering, and I build the security tools I wish I had: DLP agents, threat-intelligence platforms and analyst consoles, mostly in Python and TypeScript.
+<p align="center">AI didn't make attacks smarter, it just made them stop repeating mistakes.<br/>So when the security tool I want doesn't exist, I build it, then try to break it.</p>
 
 <p align="center">
-	<img src="https://streak-stats.demolab.com/?user=kathan2004&theme=purple&hide_border=true" width="60%"/>
+	<img src="https://raw.githubusercontent.com/Kathan2004/Kathan2004/art/stats.svg" width="100%" alt="Total contributions, current streak and longest streak"/>
 </p>
 
 <p align="center">
-	<img src="https://ghchart.rshah.org/7C3AED/kathan2004" />
+	<img src="https://raw.githubusercontent.com/Kathan2004/Kathan2004/art/mountains.svg" width="100%" alt="My GitHub contributions over the last year, drawn as mountains"/>
 </p>
 
----
-
-### Security & Technologies
-
-<p>
-
-<img src="https://img.shields.io/badge/Zscaler_ZIA-0078D4?style=flat-square&logo=zscaler&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Zero_Trust-2D3748?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Symantec_DLP-FFCC00?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Cisco_Secure_Email-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Defender_XDR-5E5E5E?style=flat-square&logo=microsoft&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/KQL-512BD4?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark"/>
-
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Nmap-00457C?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
-
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript"/>
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js"/>
-
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask"/>
-
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux"/>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker"/>
-
-<img src="https://img.shields.io/badge/CTF-7C3AED?style=flat-square"/>
-
-</p>
 
 ---
 
 ### Projects
 
-**[AgentBrain](https://github.com/Kathan2004/AgentBrain)**: local-first continuity layer for AI coding agents. A task's objective, progress, decisions and Git state live with the repository, so work moves between Claude Code, Codex, Copilot, Cursor and local models without starting over. A web control room shows every agent at work; a lead agent or a voting review council decides what lands, with evidence checks and a full audit of who wrote and approved each change. Machines join a shared hub to see each other's tasks and delegate work across them, with model tiers, autopilot and an Obsidian-style memory vault.
-<sub>TypeScript · Node.js · MCP · ACP · Git worktrees</sub>
+**AgentBrain** &nbsp;<a href="https://github.com/Kathan2004/AgentBrain"><img align="center" src="assets/btn-code.svg" alt="Code"/></a><br/>Git tells you what the code looks like. This tells the next AI agent what was happening. Switch from Claude Code to Codex to Cursor halfway through a task and nothing starts over (the agents can even vote on whose work gets merged).
 
-**[Tron](https://github.com/Kathan2004/Tron-the-DLP-Agent)**: production-ready, open-source endpoint and web DLP. Python agents (macOS, Linux, Windows) watch the clipboard, USB, file uploads and outbound network volume; a Chrome extension inspects web pastes and uploads; a React console handles fleet, policies, exceptions, governance and SIEM forwarding. Detection runs 53 validated detectors (Luhn, Verhoeff, mod-97 and more), Exact Data Match and document fingerprinting over PDFs, Office files, archives and OCR'd images, and redacts every value before an LLM triage step scores risk. Per-agent keys, encryption at rest, a hash-chained audit trail and a hardened container deployment.
-<sub>Python · Flask · React · Chrome MV3 · Docker</sub>
+**Tron** &nbsp;<a href="https://github.com/Kathan2004/Tron-the-DLP-Agent"><img align="center" src="assets/btn-code.svg" alt="Code"/></a><br/>Data leaks don't always look like attacks. Sometimes they look like Ctrl+V. Open-source data loss prevention (DLP) for endpoints and the web: it catches sensitive data in pastes, uploads and files, and redacts it before any AI model sees it.
 
-**[CyberRegis](https://github.com/Kathan2004/CyberRegis_Server)**: threat intelligence and security analysis platform combining IOC reputation (VirusTotal, AbuseIPDB, Shodan), live threat feeds, domain checks, PCAP analysis and high-risk-only alerting. Co-authored a research paper on it with faculty; reached 98.5% URL threat-detection accuracy in controlled evaluation. [Server](https://github.com/Kathan2004/CyberRegis_Server) · [Client](https://github.com/Kathan2004/CyberRegis-Client)
-<sub>Python · Flask · Next.js · TypeScript</sub>
+**CyberRegis** &nbsp;<a href="https://github.com/Kathan2004/CyberRegis_Server"><img align="center" src="assets/btn-server.svg" alt="Server"/></a> <a href="https://github.com/Kathan2004/CyberRegis-Client"><img align="center" src="assets/btn-client.svg" alt="Client"/></a><br/>Checking one shady link shouldn't take twelve tabs. A threat intelligence platform that takes an IP, domain, URL or PCAP, checks it against VirusTotal, AbuseIPDB, Shodan and more, and hands back one scored risk report. (It turned into a research paper too, btw.)
 
-**Artemis** (private): RAG assistant for third-party risk management. Answers questions over TPRM policies and runs vendor assessments with source-cited findings.
-<sub>Python · ChromaDB · Gemini · Streamlit</sub>
+**Artemis** &nbsp;(private)<br/>Every vendor says they're secure. Artemis asks for the receipts. An AI analyst for third-party risk (TPRM) and GRC: it runs vendor security assessments against your policies and cites the source behind every finding.
 
 #### Tools
 
-**[Converter Studio](https://github.com/Kathan2004/converter-studio)**: browser-only file toolkit. Compress, merge, split, protect (AES-256), sign and repair PDFs; convert and OCR images (including HEIC and QR codes); convert JSON, CSV, Excel, YAML and XML; Markdown, Word and HTML to PDF; ZIP, password ZIP, hashing and AES-256-GCM file encryption. Everything runs locally in the browser and nothing is uploaded. [Live site](https://converterstudio.netlify.app/) · [Release 2.4.0](https://github.com/Kathan2004/converter-studio/releases/tag/v2.4.0)
-<sub>JavaScript · WebAssembly · Tesseract · qpdf · Netlify</sub>
+**Converter Studio** &nbsp;<a href="https://github.com/Kathan2004/converter-studio"><img align="center" src="assets/btn-code.svg" alt="Code"/></a> <a href="https://converterstudio.netlify.app/"><img align="center" src="assets/btn-live-site.svg" alt="Live site"/></a> <a href="https://github.com/Kathan2004/converter-studio/releases/tag/v2.4.1"><img align="center" src="assets/btn-release.svg" alt="Release 2.4.1"/></a><br/>Why does converting a file mean handing it to a stranger's server? Here it doesn't. Compress, convert, sign, OCR or encrypt PDFs, images, Word, Excel, JSON and ZIPs, all in your browser. Your files never leave it.
 
-**[DanglingBlob](https://github.com/Kathan2004/DanglingBlob--File-to-Link)**: self-hosted file drop. Uploads become expiring, optionally password-protected share links, with no database.
-<sub>Netlify Functions · Netlify Blobs</sub>
+**DanglingBlob** &nbsp;<a href="https://github.com/Kathan2004/DanglingBlob--File-to-Link"><img align="center" src="assets/btn-code.svg" alt="Code"/></a><br/>Some links shouldn't live forever. Drop a file, get a link that expires (with a password, if you're the careful type), and host the whole thing yourself.
 
 ---
 
 ### Play Tic-Tac-Toe Against the Firewall
 
 <p align="center">
-	<a href="https://kathan2004.github.io/Kathan2004/"><img src="assets/ttt-preview.svg" width="300" alt="Tic-tac-toe preview. Click to play."/></a>
+	<a href="https://kathan2004.github.io/Kathan2004/"><img src="assets/sunset-board.svg" width="300" alt="Tic-tac-toe preview. Click to play."/></a>
 </p>
 
-<p align="center"><a href="https://kathan2004.github.io/Kathan2004/"><b>Play now</b></a> &nbsp;·&nbsp; three difficulty levels &nbsp;·&nbsp; the unbeatable one has never lost</p>
+<p align="center"><a href="https://kathan2004.github.io/Kathan2004/"><img align="center" src="assets/btn-play-now.svg" alt="Play now"/></a> &nbsp;·&nbsp; three difficulty levels &nbsp;·&nbsp; the unbeatable one has never lost</p>
 
 ---
 
 ### Also
 
-[Cybersecurity notes](https://github.com/Kathan2004/Notes), organised by chapter, plus a [Security+ SY0-701 practice bank](https://kathan2004.github.io/Notes/security-plus-701/) with 900 original questions.
+Cybersecurity notes, organised by chapter, plus a Security+ SY0-701 practice bank with 900 original questions.
+
+<a href="https://github.com/Kathan2004/Notes"><img align="center" src="assets/btn-notes.svg" alt="Notes"/></a> <a href="https://kathan2004.github.io/Notes/security-plus-701/"><img align="center" src="assets/btn-practice-bank.svg" alt="Practice bank"/></a>
 
 ### Connect
 
-[LinkedIn](https://linkedin.com/in/kathansomani2004)
-
-<img src="assets/snake-bottom.svg" width="100%" alt=""/>
-
-</td>
-</tr>
-</table>
+<a href="https://linkedin.com/in/kathansomani2004"><img align="center" src="assets/btn-linkedin.svg" alt="LinkedIn"/></a>

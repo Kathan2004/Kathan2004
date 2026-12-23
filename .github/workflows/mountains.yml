@@ -1,0 +1,23 @@
+name: Update contribution mountains
+on:
+  schedule:
+    - cron: "30 19 * * *"   # 01:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: mkdir /tmp/art && python3 scripts/mountains.py /tmp/art
+      - name: Publish as a single commit on the art branch, so main stays clean
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/art && git init -q -b art && git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Contribution art"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" art
